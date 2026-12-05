@@ -36,3 +36,5 @@ Before writing a new detector, check whether the generic `process` and `mtime` d
 ## Releasing
 
 Published by hand — see [RELEASING.md](RELEASING.md).
+
+<!-- thinker CI on AWS: test branch, safe to delete -->
